@@ -23,3 +23,5 @@ Current scope: English X labels; MP4 up to 512 MB; selectors and readiness indic
 To update, replace the files, click the extension’s **Reload** control on the extensions page, and refresh X tabs. To uninstall, remove it from the extensions page, then generate a new app pairing code to revoke access.
 
 Developer checks: `npm ci --ignore-scripts`, `npm test`. Node modules and tests are not needed to load the extension.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
