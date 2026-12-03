@@ -95,3 +95,5 @@ Build on the target OS. GitHub Actions builds Windows x64, Linux x64, macOS Inte
 ## License and privacy
 
 Application source: [MIT](LICENSE). Bundled third-party components and AI model weights retain their own licenses; see [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt), `tools/realesrgan/LICENSE*`, and package runtime-license notices. FFmpeg is a separate dependency with its own license. There is no analytics or hosted media service. GitHub hosts the marketing site and source; it does not receive your local montage files.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
