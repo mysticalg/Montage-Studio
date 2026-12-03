@@ -25,3 +25,5 @@ To update, replace the files, click the extension’s **Reload** control on the 
 Developer checks: `npm ci --ignore-scripts`, `npm test`. Node modules and tests are not needed to load the extension.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
